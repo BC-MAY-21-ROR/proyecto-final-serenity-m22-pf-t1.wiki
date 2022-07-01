@@ -1,4 +1,4 @@
-Developer Ruby on Rails
+Developers Ruby on Rails
 Co-authored-by: @acorzo <[alexecorzo@gmail.com](mailto:alexecorzo@gmail.com)>
 Co-authored-by: @jumaquba <[jumaquba@gmail.com](mailto:jumaquba@gmail.com)>
 Co-authored-by: @EdwardMD <[Edwardmi444@gmail.com](mailto:Edwardmi444@gmail.com)>
