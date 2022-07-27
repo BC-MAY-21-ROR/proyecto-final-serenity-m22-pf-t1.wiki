@@ -1,4 +1,4 @@
-# lessons learned
+# Lessons learned
 Good afternoon colleagues, this week we will make an adjustment to the way we work; in order to improve the development process, avoid blockages, and make accurate estimates, please note the definitions of **DoR** and **DoD**.
 
 ## Definition of Ready
@@ -13,4 +13,3 @@ Good afternoon colleagues, this week we will make an adjustment to the way we wo
 * Code is enhanced with rubocop and complies with sandimeter greater than 92
 * Functional tests passed
 * Code has been integrated to master
-
